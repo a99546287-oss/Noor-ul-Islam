@@ -1,0 +1,691 @@
+/* ===========================
+   Noor-ul-Islam Website
+   Made by Abuzar
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f5f7fa;
+    color:#222;
+    line-height:1.6;
+}
+
+/* Logo */
+
+.logo{
+    text-align:center;
+    background:#0f766e;
+    color:white;
+    padding:25px;
+}
+
+.logo h1{
+    font-size:55px;
+}
+
+.logo h2{
+    margin-top:10px;
+    font-size:32px;
+}
+
+.logo p{
+    margin-top:10px;
+}
+
+/* Hero */
+
+.hero{
+    background:linear-gradient(135deg,#0f766e,#14b8a6);
+    color:white;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h1,
+.hero h2{
+    margin-bottom:15px;
+}
+
+.hero p{
+    margin-bottom:20px;
+}
+
+.hero button{
+    padding:12px 25px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+/* Search */
+
+.search{
+    text-align:center;
+    padding:25px;
+}
+
+.search input{
+    width:300px;
+    max-width:90%;
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.search button{
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:#0f766e;
+    color:white;
+}
+/* ===========================
+   Navigation
+=========================== */
+
+nav{
+    background:#ffffff;
+    padding:15px;
+    text-align:center;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+}
+
+nav a{
+    text-decoration:none;
+    color:#0f766e;
+    margin:0 15px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#14b8a6;
+}
+
+/* ===========================
+   Sections
+=========================== */
+
+section{
+    padding:40px 20px;
+}
+
+/* ===========================
+   Cards
+=========================== */
+
+.cards,
+.features,
+.services,
+.name-box,
+.prayer-container,
+.stats-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.card,
+.feature-card,
+.box,
+.item,
+.prayer-card,
+.stat-card{
+
+    width:280px;
+    background:#ffffff;
+    padding:20px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 10px 20px rgba(0,0,0,.10);
+
+    transition:.4s;
+}
+
+.card:hover,
+.feature-card:hover,
+.box:hover,
+.item:hover,
+.prayer-card:hover,
+.stat-card:hover{
+
+    transform:translateY(-10px);
+    box-shadow:0 18px 35px rgba(0,0,0,.18);
+
+}
+
+.card h2,
+.feature-card h2,
+.box h2,
+.item h2,
+.prayer-card h2{
+    margin-bottom:10px;
+    color:#0f766e;
+}
+
+.card p,
+.feature-card p,
+.box p,
+.item p,
+.prayer-card p{
+    color:#555;
+}
+/* ===========================
+   Prayer Section
+=========================== */
+
+.prayer{
+    background:#eefaf8;
+    text-align:center;
+}
+
+.prayer h1{
+    color:#0f766e;
+    margin-bottom:30px;
+}
+
+.city-box{
+    text-align:center;
+    margin:30px 0;
+}
+
+.city-box select,
+.city-box button{
+    padding:10px 15px;
+    margin:5px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.city-box button{
+    background:#0f766e;
+    color:white;
+    cursor:pointer;
+}
+
+/* ===========================
+   Clock & Hijri
+=========================== */
+
+.clock,
+.hijri-section{
+    text-align:center;
+}
+
+#clock,
+#hijriDate{
+    font-size:30px;
+    color:#0f766e;
+    margin-top:15px;
+    font-weight:bold;
+}
+
+/* ===========================
+   Contact
+=========================== */
+
+.contact{
+    text-align:center;
+}
+
+.contact input,
+.contact textarea{
+
+    width:90%;
+    max-width:500px;
+    padding:12px;
+    margin:10px 0;
+
+    border:1px solid #ccc;
+    border-radius:10px;
+}
+
+.contact textarea{
+    height:140px;
+    resize:none;
+}
+
+.contact button{
+
+    background:#0f766e;
+    color:white;
+
+    border:none;
+    padding:12px 25px;
+
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+footer{
+
+    background:#0f766e;
+    color:white;
+
+    text-align:center;
+    padding:30px 20px;
+
+}
+
+footer a{
+
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+
+}
+
+footer a:hover{
+    color:#ffd54f;
+}
+
+/* ===========================
+   Scroll Button
+=========================== */
+
+#topBtn{
+
+    position:fixed;
+
+    right:20px;
+    bottom:20px;
+
+    width:45px;
+    height:45px;
+
+    border:none;
+    border-radius:50%;
+
+    background:#0f766e;
+    color:white;
+
+    cursor:pointer;
+
+    display:none;
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+.cards,
+.features,
+.services,
+.name-box,
+.prayer-container,
+.stats-container{
+
+flex-direction:column;
+align-items:center;
+
+}
+
+.hero h1{
+font-size:32px;
+}
+
+.hero h2{
+font-size:26px;
+}
+
+.logo h1{
+font-size:42px;
+}
+
+}
+/* ===========================
+   Beautiful Buttons
+=========================== */
+
+button{
+
+    transition:.3s;
+}
+
+button:hover{
+
+    transform:scale(1.05);
+
+    background:#14b8a6;
+
+}
+
+/* ===========================
+   Loader
+=========================== */
+
+#loader{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100vh;
+
+    background:white;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    font-size:35px;
+    font-weight:bold;
+
+    color:#0f766e;
+
+    z-index:9999;
+
+}
+
+/* ===========================
+   Smooth Scroll
+=========================== */
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+/* ===========================
+   Fade Animation
+=========================== */
+
+.card,
+.feature-card,
+.box,
+.item,
+.prayer-card,
+.stat-card{
+
+animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ===========================
+   Islamic Quote
+=========================== */
+
+.quote,
+.quote-section{
+
+text-align:center;
+
+background:#f8fffd;
+
+}
+
+.quote-box{
+
+max-width:700px;
+
+margin:auto;
+
+padding:25px;
+
+background:white;
+
+border-radius:15px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.1);
+
+}
+
+/* ===========================
+   Tasbeeh
+=========================== */
+
+.tasbeeh{
+
+text-align:center;
+
+}
+
+#count{
+
+font-size:55px;
+
+color:#0f766e;
+
+margin:20px;
+
+}
+
+/* ===========================
+   Hover Effect
+=========================== */
+
+img{
+
+transition:.4s;
+
+}
+
+img:hover{
+
+transform:scale(1.05);
+
+}
+
+/* ===========================
+   Selection Color
+=========================== */
+
+::selection{
+
+background:#0f766e;
+
+color:white;
+
+}
+
+/* ===========================
+   Scrollbar
+=========================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#eee;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#0f766e;
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#14b8a6;
+
+}
+#progress{
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+height:5px;
+
+width:0%;
+
+background:#0f766e;
+
+z-index:9999;
+
+}
+.slider{
+
+text-align:center;
+
+margin:40px 0;
+
+}
+
+.slider img{
+
+width:90%;
+
+max-width:900px;
+
+height:450px;
+
+object-fit:cover;
+
+border-radius:15px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+
+}
+
+.slider-buttons{
+
+margin-top:15px;
+
+}
+
+.slider-buttons button{
+
+padding:10px 18px;
+
+margin:0 8px;
+
+border:none;
+
+border-radius:8px;
+
+background:#0f766e;
+
+color:#fff;
+
+cursor:pointer;
+
+font-size:18px;
+
+}
+.audio-player{
+
+text-align:center;
+
+padding:40px 20px;
+
+}
+
+.controls{
+
+margin-top:20px;
+
+}
+
+.controls button{
+
+padding:12px 18px;
+
+margin:5px;
+
+border:none;
+
+border-radius:8px;
+
+background:#0f766e;
+
+color:white;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.controls button:hover{
+
+background:#14b8a6;
+
+transform:translateY(-3px);
+
+}
+.playlist{
+
+text-align:center;
+
+padding:40px;
+
+}
+
+.playlist button{
+
+padding:12px 18px;
+
+margin:6px;
+
+border:none;
+
+border-radius:10px;
+
+background:#0f766e;
+
+color:white;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.playlist button:hover{
+
+background:#14b8a6;
+
+transform:scale(1.05);
+
+}

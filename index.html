@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noor-ul-Islam</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Logo -->
+    <div class="logo">
+        <h1>﷽</h1>
+        <h2>Islamic World</h2>
+        <p>Quran • Ahadees • Duaen • Naat</p>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Welcome to Islamic World</h2>
+        <p>Explore Quran, Ahadees, Duaen and Naat</p>
+    </section>
+
+    <!-- Search -->
+    <div class="search">
+        <input type="text" placeholder="Search Islamic World...">
+        <button>Search</button>
+    </div>
+
+    <p>Welcome to Islamic World</p>
+    <p>اسلامی معلومات، قرآن، حدیث، دعائیں اور نعتیں</p>
+
+    <hr>
+
+    <!-- Menu -->
+    <h3>Menu</h3>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="quran.html">Quran</a>
+        <a href="ahadees.html">Ahadees</a>
+        <a href="duaen.html">Duaen</a>
+        <a href="naat.html">Naat</a>
+    </nav>
+
+    <!-- Islamic Sections -->
+
+    <section>
+        <h2>📖 Quran Kareem</h2>
+        <p>Read and learn Quran Kareem with translation.</p>
+    </section>
+
+    <section>
+        <h2>📜 Ahadees</h2>
+        <p>Beautiful Ahadees from Islamic teachings.</p>
+    </section>
+
+    <section>
+        <h2>🤲 Duaen</h2>
+        <p>Daily duas for every Muslim.</p>
+    </section>
+
+    <section>
+        <h2>🎙️ Naat</h2>
+        <p>Listen to beautiful Naat audio.</p>
+    </section>
+
+    <!-- Navigation -->
+
+    <nav>
+        <h2>Islamic Web</h2>
+
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Quran</a></li>
+            <li><a href="#">Hadith</a></li>
+            <li><a href="#">Dua</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Quote -->
+
+    <section class="quote-section">
+
+        <h2>🌙 Daily Islamic Reminder</h2>
+
+        <div class="quote-box">
+            <p id="quote"></p>
+        </div>
+
+    </section>
+
+    <!-- Cards -->
+
+    <section class="cards">
+
+        <div class="card">
+            <h2>📖 Quran</h2>
+            <p>Read the Holy Quran with Translation.</p>
+        </div>
+
+        <div class="card">
+            <h2>📜 Hadith</h2>
+            <p>Authentic Hadith Collections.</p>
+        </div>
+
+        <div class="card">
+            <h2>🤲 Daily Dua</h2>
+            <p>Morning & Evening Duas.</p>
+        </div>
+
+    </section>
+
+    <!-- Hadith -->
+
+    <section class="hadith-section">
+
+        <h2>📖 Hadith of the Day</h2>
+
+        <div class="hadith-card">
+
+            <p id="hadith">
+                "The best among you are those who learn the Qur'an and teach it."
+            </p>
+
+            <p class="reference">
+                (Sahih al-Bukhari)
+            </p>
+
+        </div>
+
+    </section>
+    </section>
+    <!-- Footer -->
+
+<footer>
+    <p>© 2026 Islamic Website | Made By Abuzar</p>
+</footer>
+
+<!-- About Islam -->
+
+<section class="about">
+
+    <h1>About Islam</h1>
+
+    <p>
+        Islam is the religion of peace. It teaches us honesty, kindness,
+        respect, mercy and worship of Allah alone.
+    </p>
+
+    <button>Learn More</button>
+
+</section>
+
+<!-- 99 Names of Allah -->
+
+<section class="allah">
+
+    <h1>99 Names of Allah</h1>
+
+    <div class="name-box">
+
+        <div class="item">
+            <h2>الرَّحْمٰن</h2>
+            <p>Ar-Rahman</p>
+            <span>The Most Merciful</span>
+        </div>
+
+        <div class="item">
+            <h2>الرَّحِيم</h2>
+            <p>Ar-Raheem</p>
+            <span>The Most Compassionate</span>
+        </div>
+
+        <div class="item">
+            <h2>الْمَلِك</h2>
+            <p>Al-Malik</p>
+            <span>The King</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Digital Tasbeeh -->
+
+<section class="tasbeeh">
+
+    <h1>📿 Digital Tasbeeh</h1>
+
+    <h2 id="count">0</h2>
+
+    <button onclick="increase()">+ Tasbeeh</button>
+
+    <button onclick="reset()">Reset</button>
+
+</section>
+
+<!-- Dark Mode -->
+
+<button id="mode" onclick="changeMode()">🌙</button>
+
+<!-- Scroll Top -->
+
+<button id="topBtn" onclick="topFunction()">⬆</button>
+
+<!-- Prayer Times -->
+
+<section class="prayer" id="prayer">
+
+    <h1>🕌 Prayer Times</h1>
+
+    <div class="prayer-container">
+
+        <div class="prayer-card">
+            <h2>🌅 Fajr</h2>
+            <p id="fajr">05:00 AM</p>
+        </div>
+
+        <div class="prayer-card">
+            <h2>☀ Dhuhr</h2>
+            <p id="dhuhr">12:30 PM</p>
+        </div>
+
+        <div class="prayer-card">
+            <h2>🌤 Asr</h2>
+            <p id="asr">04:15 PM</p>
+        </div>
+
+        <div class="prayer-card">
+            <h2>🌇 Maghrib</h2>
+            <p id="maghrib">06:45 PM</p>
+        </div>
+
+        <div class="prayer-card">
+            <h2>🌙 Isha</h2>
+            <p id="isha">08:15 PM</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- City Selection -->
+
+<div class="city-box">
+
+    <label>Select City:</label>
+
+    <select id="city">
+
+        <option value="Lahore">Lahore</option>
+        <option value="Karachi">Karachi</option>
+        <option value="Islamabad">Islamabad</option>
+        <option value="Multan">Multan</option>
+        <option value="Peshawar">Peshawar</option>
+
+    </select>
+
+    <button onclick="getPrayer()">Load Prayer Times</button>
+
+</div>
+<!-- Clock -->
+
+<section class="clock">
+
+    <h1>🕒 Current Time</h1>
+
+    <h2 id="clock">00:00:00</h2>
+
+</section>
+
+<!-- Islamic Date -->
+
+<section class="hijri-section">
+
+    <h2>🕌 Islamic Date</h2>
+
+    <div class="hijri-card">
+
+        <h3 id="hijriDate">Loading Hijri Date...</h3>
+
+    </div>
+
+</section>
+
+<!-- Features -->
+
+<section class="features">
+
+    <div class="feature-card">
+        <h2>📖 Quran</h2>
+        <p>Read the Holy Quran with Urdu & English Translation.</p>
+    </div>
+
+    <div class="feature-card">
+        <h2>📜 Hadith</h2>
+        <p>Authentic Hadith Collections for Daily Learning.</p>
+    </div>
+
+    <div class="feature-card">
+        <h2>🤲 Daily Dua</h2>
+        <p>Morning, Evening and Daily Life Duas.</p>
+    </div>
+
+    <div class="feature-card">
+        <h2>🕌 Prayer Times</h2>
+        <p>Live Prayer Times for your City.</p>
+    </div>
+
+</section>
+
+<!-- Statistics -->
+
+<section class="stats">
+
+    <h2>📊 Noor-ul-Islam Statistics</h2>
+
+    <div class="stats-container">
+
+        <div class="stat-card">
+            <h3 id="quranCount">0</h3>
+            <p>Quran Surahs</p>
+        </div>
+
+        <div class="stat-card">
+            <h3 id="hadithCount">0</h3>
+            <p>Hadith Books</p>
+        </div>
+
+        <div class="stat-card">
+            <h3 id="duaCount">0</h3>
+            <p>Daily Duas</p>
+        </div>
+
+        <div class="stat-card">
+            <h3 id="prayerCount">0</h3>
+            <p>Prayer Times</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Search -->
+
+<div class="search-box">
+
+    <input type="text" id="search" placeholder="Search...">
+
+    <button onclick="searchText()">🔍</button>
+
+</div>
+
+<!-- Footer -->
+
+<footer>
+
+    <h2>🕌 Noor-ul-Islam</h2>
+
+    <p>Quran • Hadith • Dua • Prayer Times</p>
+
+    <div>
+
+        <a href="#">Facebook</a>
+        <a href="#">YouTube</a>
+        <a href="#">Instagram</a>
+
+    </div>
+
+    <p>© 2026 All Rights Reserved</p>
+
+</footer>
+<div id="progress"></div>
+<footer>
+
+© <span id="year"></span> Noor-ul-Islam
+
+</footer>
+<section class="slider">
+
+<img id="slider" src="images/slide1.jpg">
+
+<div class="slider-buttons">
+
+<button onclick="previousSlide()">⬅</button>
+
+<button onclick="nextSlide()">➡</button>
+
+</div>
+
+</section>
+<section class="audio-player">
+
+<h2>🎙️ Naat Player</h2>
+
+<audio id="naatPlayer">
+
+<source src="audio/naat.mp3" type="audio/mpeg">
+
+</audio>
+
+<div class="controls">
+
+<button onclick="playAudio()">▶ Play</button>
+
+<button onclick="pauseAudio()">⏸ Pause</button>
+
+<button onclick="stopAudio()">⏹ Stop</button>
+
+<button onclick="volumeUp()">🔊 +</button>
+
+<button onclick="volumeDown()">🔉 -</button>
+
+<button onclick="muteAudio()">🔇 Mute</button>
+
+</div>
+
+</section>
+<section class="playlist">
+
+<h2>🎙️ Islamic Audio Playlist</h2>
+
+<audio id="naatPlayer" controls></audio>
+
+<br><br>
+
+<button onclick="previousTrack()">⏮ Previous</button>
+
+<button onclick="playTrack()">▶ Play</button>
+
+<button onclick="pauseTrack()">⏸ Pause</button>
+
+<button onclick="nextTrack()">⏭ Next</button>
+
+<button onclick="repeatTrack()">🔁 Repeat</button>
+
+<button onclick="shuffleTrack()">🔀 Shuffle</button>
+
+</section>
+<button id="favoriteBtn">🤍 Add To Favorites</button>
+
+<p id="dailyAyah"></p>
+
+<p id="dailyHadith"></p>
+
+<h3 id="today"></h3>
+<h2>❤️ Likes: <span id="likes">0</span></h2>
+
+<button onclick="addLike()">❤️ Like</button>
+
+<br><br>
+
+<input id="commentInput" placeholder="Write Comment">
+
+<button onclick="addComment()">Send</button>
+
+<ul id="commentList"></ul>
+
+<br>
+
+<input id="userName" placeholder="Your Name">
+
+<button onclick="saveUserName()">Save Name</button>
+<p id="bookmark"></p>
+
+<p>Total Visits :
+<span id="totalVisits">0</span>
+</p>
+
+<button onclick="saveBookmark('Surah Al-Baqarah')">
+📖 Save Bookmark
+</button>
+
+
+
+
+<!-- JavaScript -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
